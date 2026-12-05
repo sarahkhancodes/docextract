@@ -1,0 +1,9 @@
+ABC Traders
+Invoice No: INV-101
+Date: 05 December 2026
+Customer: Ahmed Store
+
+2 Keyboards @ PKR 1500 each
+3 Mouse Pads @ PKR 500 each
+
+Total: PKR 4500

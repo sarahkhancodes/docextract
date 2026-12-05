@@ -1,0 +1,20 @@
+{
+  "invoice_number": "R-205",
+  "supplier": "City Stationery",
+  "invoice_date": "2026-12-05",
+  "due_date": null,
+  "currency": "PKR",
+  "total": 1000.0,
+  "items": [
+    {
+      "description": "Notebooks",
+      "quantity": 4.0,
+      "unit_price": 200.0
+    },
+    {
+      "description": "Pens",
+      "quantity": 2.0,
+      "unit_price": 100.0
+    }
+  ]
+}
