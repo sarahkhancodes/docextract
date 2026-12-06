@@ -1,0 +1,6 @@
+CORNER CAFE
+flat white 3.40
+banana bread 2.95
+TOTAL 6.35
+paid card
+thank you!
